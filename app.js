@@ -323,7 +323,7 @@ lines().slice(1).forEach(function(l){var i=l.indexOf(': ');d[l.slice(0,i)]=l.sli
 var b=f.querySelector('.fmb .btn');b.disabled=true;say('Sending...');
 var done=false,t=setTimeout(function(){if(!done)fail()},12000);
 function fail(){done=true;b.disabled=false;say('We could not send it from here. Please use the WhatsApp button.')}
-fetch('https://formsubmit.co/ajax/jospark47@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)})
+fetch('https://formsubmit.co/ajax/fabulaspark174@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)})
 .then(function(r){return r.json()}).then(function(j){clearTimeout(t);if(done)return;done=true;b.disabled=false;
 if(j&&(j.success===true||j.success==='true')){say('Thank you. We received your message and will reply soon.');f.reset();sync()}else fail()}).catch(function(){clearTimeout(t);if(!done)fail()})})
 })();
